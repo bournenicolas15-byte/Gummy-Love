@@ -1,0 +1,6 @@
+{
+  "name": "Gummy Love",
+  "description": "A vibrant Android arcade recreation of the Gummibär I Love You lost media mini-games featuring Lucky in Love, Head Over Heels, and Flight of Fancy.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

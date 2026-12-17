@@ -1,0 +1,56 @@
+<resources>
+    <string name="app_name">Gummy Love</string>
+    <string name="title_gummibar">Gummibär</string>
+    <string name="subtitle_i_love_you">I Love You</string>
+    <string name="badge_lost_media">2011 Lost Media Edition</string>
+
+    <string name="mode_lucky_title">1. Lucky in Love</string>
+    <string name="mode_lucky_short">Lucky in Love</string>
+    <string name="mode_lucky_desc">Catch falling hearts &amp; dodge purple gummies</string>
+
+    <string name="mode_heels_title">2. Head Over Heels</string>
+    <string name="mode_heels_short">Head Over Heels</string>
+    <string name="mode_heels_desc">Bounce high on pink trampolines for hearts</string>
+
+    <string name="mode_flight_title">3. Flight of Fancy</string>
+    <string name="mode_flight_short">Flight of Fancy</string>
+    <string name="mode_flight_desc">Soar through the sky — don\'t miss a heart!</string>
+
+    <string name="controls_hint">Slide finger anywhere or use Arrow keys</string>
+    <string name="controls_hint_tablet">Drag on the stage or use Arrow keys to steer</string>
+    <string name="best_score_format">Best: %1$d</string>
+    <string name="hud_score_format">%1$d</string>
+    <string name="hud_best_short">BEST %1$d</string>
+
+    <string name="btn_menu">Menu</string>
+    <string name="btn_pause">Pause</string>
+    <string name="btn_resume">Resume</string>
+    <string name="btn_play_again">Play Again</string>
+    <string name="btn_main_menu">Main Menu</string>
+    <string name="btn_restart">Restart</string>
+
+    <string name="paused_title">Paused</string>
+    <string name="paused_subtitle">Take a gummy breather!</string>
+
+    <string name="gameover_title">Game Over!</string>
+    <string name="gameover_hearts_collected">Hearts Collected: %1$d</string>
+    <string name="gameover_new_best">New High Score!</string>
+    <string name="gameover_reason_enemy">Bonked by a grumpy purple gummy!</string>
+    <string name="gameover_reason_fell">Oops! Missed the trampoline!</string>
+    <string name="gameover_reason_missed_heart">A heart slipped past you!</string>
+
+    <string name="side_panel_title">Arcade Cabinet</string>
+    <string name="side_panel_total_best">Total Best Hearts</string>
+    <string name="side_panel_how_to_play">How to Play</string>
+
+    <string name="cd_sound_on">Sound effects on, tap to mute</string>
+    <string name="cd_sound_off">Sound effects muted, tap to unmute</string>
+    <string name="cd_haptics_on">Vibration on, tap to turn off</string>
+    <string name="cd_haptics_off">Vibration off, tap to turn on</string>
+    <string name="cd_pause_game">Pause game</string>
+    <string name="cd_return_menu">Return to main menu</string>
+    <string name="cd_heart_icon">Hearts collected</string>
+    <string name="cd_trophy_icon">Personal best score</string>
+    <string name="cd_menu_background">Dreamy pastel candy sky with fluffy clouds and floating hearts</string>
+    <string name="cd_gummy_mascot">Gummibär smiling mascot</string>
+</resources>
